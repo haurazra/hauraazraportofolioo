@@ -1,0 +1,482 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Portfolio Haura Azra Affifah</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+scroll-behavior:smooth;
+}
+
+body{
+font-family:'Poppins',sans-serif;
+background:#f5f7ff;
+color:#333;
+overflow-x:hidden;
+}
+
+nav{
+position:fixed;
+top:0;
+width:100%;
+background:rgba(79,70,229,0.95);
+backdrop-filter:blur(10px);
+z-index:1000;
+padding:15px 0;
+box-shadow:0 2px 15px rgba(0,0,0,0.1);
+}
+
+nav ul{
+display:flex;
+justify-content:center;
+list-style:none;
+gap:35px;
+}
+
+nav a{
+text-decoration:none;
+color:white;
+font-weight:600;
+transition:.3s;
+}
+
+nav a:hover{
+color:#ddd6fe;
+}
+
+header{
+min-height:100vh;
+background:linear-gradient(135deg,#4f46e5,#7c3aed,#9333ea);
+display:flex;
+align-items:center;
+justify-content:center;
+text-align:center;
+padding:120px 20px 80px;
+color:white;
+}
+
+.hero{
+max-width:900px;
+}
+
+.profile{
+width:250px;
+height:250px;
+border-radius:50%;
+object-fit:cover;
+border:8px solid white;
+box-shadow:0 15px 35px rgba(0,0,0,0.3);
+margin-bottom:25px;
+}
+
+.hero h1{
+font-size:52px;
+margin-bottom:10px;
+}
+
+.hero p{
+font-size:20px;
+margin-bottom:10px;
+}
+
+.stats{
+display:flex;
+justify-content:center;
+flex-wrap:wrap;
+gap:20px;
+margin-top:35px;
+}
+
+.stat{
+background:rgba(255,255,255,0.15);
+padding:20px;
+border-radius:20px;
+min-width:160px;
+backdrop-filter:blur(10px);
+}
+
+.stat h2{
+font-size:35px;
+margin-bottom:5px;
+}
+
+.container{
+max-width:1200px;
+margin:auto;
+padding:50px 20px;
+}
+
+.card{
+background:white;
+padding:35px;
+border-radius:25px;
+margin-bottom:30px;
+box-shadow:0 10px 30px rgba(0,0,0,0.08);
+transition:.4s;
+}
+
+.card:hover{
+transform:translateY(-8px);
+}
+
+.card h2{
+color:#4f46e5;
+margin-bottom:20px;
+font-size:30px;
+}
+
+.card p{
+line-height:1.9;
+margin-bottom:15px;
+}
+
+.skill-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:15px;
+}
+
+.skill{
+background:#eef2ff;
+padding:15px;
+border-radius:15px;
+font-weight:600;
+text-align:center;
+}
+
+.link-btn{
+display:block;
+padding:18px;
+background:#eef2ff;
+margin:12px 0;
+border-radius:15px;
+text-decoration:none;
+color:#312e81;
+font-weight:600;
+transition:.3s;
+}
+
+.link-btn:hover{
+background:#4f46e5;
+color:white;
+transform:scale(1.02);
+}
+
+footer{
+background:#312e81;
+color:white;
+text-align:center;
+padding:30px;
+margin-top:50px;
+}
+
+.contact p{
+margin:10px 0;
+font-size:18px;
+}
+
+</style>
+</head>
+
+<body>
+
+<nav>
+<ul>
+<li><a href="#tentang">Tentang</a></li>
+<li><a href="#pendidikan">Pendidikan</a></li>
+<li><a href="#keahlian">Keahlian</a></li>
+<li><a href="#tugas">Tugas</a></li>
+<li><a href="#kuis">Kuis</a></li>
+<li><a href="#kontak">Kontak</a></li>
+</ul>
+</nav>
+
+<header>
+
+<div class="hero">
+
+<img src="profile.jpg.jpeg" alt="Haura Azra Affifah" class="profile">
+
+<h1>Haura Azra Affifah</h1>
+
+<p>NPM : 2513025026</p>
+
+<p>Mahasiswa Teknologi Informasi - Universitas Lampung</p>
+
+<div class="stats">
+
+<div class="stat">
+<h2>5</h2>
+<p>Tugas</p>
+</div>
+
+<div class="stat">
+<h2>4</h2>
+<p>Kuis</p>
+</div>
+
+<div class="stat">
+<h2>2025</h2>
+<p>Angkatan</p>
+</div>
+
+</div>
+
+</div>
+
+</header>
+
+<div class="container">
+
+<div class="card" id="tentang">
+
+<h2>✨ Tentang Saya</h2>
+
+<p>
+Halo, saya Haura Azra Affifah, mahasiswa Program Studi Teknologi Informasi Universitas Lampung angkatan 2025 dan lulusan SMA Negeri 4 Metro. Saya memiliki ketertarikan yang besar terhadap perkembangan teknologi, khususnya dalam bidang pengembangan web, desain digital, dan pemrograman. Sejak mengenal dunia teknologi, saya tertarik untuk memahami bagaimana sebuah aplikasi atau website dapat dirancang dan dikembangkan sehingga mampu memberikan manfaat bagi banyak orang. Bagi saya, teknologi bukan hanya sekadar alat untuk mempermudah pekerjaan, tetapi juga menjadi sarana untuk menciptakan inovasi, menyelesaikan permasalahan, serta mendukung berbagai aktivitas manusia agar menjadi lebih efektif dan efisien. Ketertarikan tersebut mendorong saya untuk terus belajar dan mengembangkan kemampuan di bidang teknologi informasi.
+
+<p>
+Sebagai mahasiswa Teknologi Informasi, saya berusaha untuk terus meningkatkan pengetahuan dan keterampilan melalui kegiatan perkuliahan, praktikum, pengerjaan tugas, proyek, maupun pembelajaran secara mandiri. Saya tertarik mempelajari berbagai bidang seperti pengembangan website, desain antarmuka pengguna (UI/UX), basis data, pemrograman, serta teknologi digital yang terus berkembang dari waktu ke waktu. Saya percaya bahwa dunia teknologi menuntut kemampuan untuk terus beradaptasi dan belajar sepanjang hayat. Oleh karena itu, saya selalu berusaha memanfaatkan setiap kesempatan untuk memperluas wawasan, mengasah kemampuan berpikir kritis, meningkatkan kreativitas, serta membangun pengalaman yang dapat mendukung perkembangan diri saya baik di lingkungan akademik maupun profesional.</p>
+
+<p>
+Selain bidang akademik, saya juga memiliki minat untuk mengembangkan kemampuan dalam bekerja sama, berkomunikasi, dan menyelesaikan masalah secara efektif. Saya menyadari bahwa keberhasilan dalam dunia teknologi tidak hanya ditentukan oleh kemampuan teknis, tetapi juga oleh kemampuan untuk berkolaborasi dengan orang lain dan memahami kebutuhan pengguna. Karena itu, saya berusaha untuk terus melatih keterampilan interpersonal, meningkatkan rasa tanggung jawab, serta membangun sikap disiplin dan konsisten dalam setiap pekerjaan yang saya lakukan. Pengalaman belajar dan bekerja dalam tim menjadi bagian penting dalam proses pengembangan diri saya.</p>
+
+<p>
+Website portfolio ini dibuat sebagai media dokumentasi dan penyimpanan berbagai hasil pembelajaran yang saya peroleh selama menempuh pendidikan di Universitas Lampung. Di dalam website ini terdapat kumpulan tugas, kuis, praktikum, proyek, serta berbagai aktivitas akademik yang telah saya kerjakan sebagai bagian dari proses belajar. Melalui portfolio ini, saya ingin menunjukkan perjalanan, perkembangan kemampuan, dan pengalaman yang saya miliki di bidang teknologi informasi. Selain itu, website ini juga menjadi sarana untuk merefleksikan proses belajar yang telah dilalui sekaligus memotivasi diri agar terus berkembang dan menghasilkan karya yang lebih baik di masa mendatang. Saya berharap portfolio ini dapat menjadi langkah awal dalam membangun rekam jejak akademik dan profesional yang bermanfaat bagi pengembangan karier saya di dunia teknologi.</p>
+
+</div>
+<div class="card" id="pendidikan">
+
+<h2>🎓 Riwayat Pendidikan</h2>
+
+<p>
+Perjalanan pendidikan saya dimulai dengan menempuh pendidikan dasar hingga menengah yang memberikan banyak pengalaman dan pembelajaran berharga.
+</p>
+
+<p>
+Saya merupakan lulusan SMA Negeri 4 Metro. Selama masa sekolah, saya memperoleh berbagai pengalaman yang membantu meningkatkan kemampuan berpikir kritis, komunikasi, kerja sama tim, serta tanggung jawab dalam menyelesaikan berbagai tugas akademik.
+</p>
+
+<p>
+Saat ini saya melanjutkan pendidikan di Program Studi Teknologi Informasi Universitas Lampung. Di lingkungan perkuliahan saya mempelajari berbagai bidang ilmu seperti algoritma,interaksi manusia dan komputer, algoritma dan struktur data, sistem informasi, dan grafika komputer dan masih banyak lagi.
+</p>
+
+</div>
+
+<div class="card">
+
+<h2>📖 Perjalanan Akademik</h2>
+
+<p>
+Setiap mata kuliah yang saya pelajari memberikan wawasan baru mengenai perkembangan teknologi dan penerapannya dalam kehidupan sehari-hari.
+</p>
+
+<p>
+Melalui berbagai praktikum dan proyek, saya belajar bagaimana menggabungkan teori dengan praktik sehingga mampu menghasilkan solusi yang lebih efektif dan inovatif.
+</p>
+
+<p>
+Saya percaya bahwa proses belajar merupakan perjalanan yang berkelanjutan. Oleh karena itu saya selalu berusaha untuk terus meningkatkan kemampuan dan pengetahuan yang saya miliki.
+</p>
+
+</div>
+
+<div class="card" id="keahlian">
+
+<h2>💡 Keahlian</h2>
+
+<div class="skill-grid">
+
+<div class="skill">HTML</div>
+
+<div class="skill">CSS</div>
+
+<div class="skill">JavaScript Dasar</div>
+
+<div class="skill">Microsoft Word</div>
+
+<div class="skill">Microsoft Excel</div>
+
+<div class="skill">Microsoft PowerPoint</div>
+
+<div class="skill">Canva Design</div>
+
+<div class="skill">Desain Presentasi</div>
+
+<div class="skill">Pemrograman Dasar</div>
+
+<div class="skill">Problem Solving</div>
+
+<div class="skill">Team Work</div>
+
+<div class="skill">Komunikasi</div>
+
+</div>
+
+</div>
+
+<div class="card">
+
+<h2>🎯 Hobi dan Minat</h2>
+
+<p>
+Di luar kegiatan akademik, saya memiliki berbagai minat yang membantu mengembangkan kreativitas dan wawasan saya.
+</p>
+
+<p>
+Saya senang mempelajari perkembangan teknologi terbaru, membuat desain menggunakan Canva, membaca artikel mengenai teknologi digital, mendengarkan musik, serta menonton video edukasi yang dapat menambah pengetahuan.
+</p>
+
+<p>
+Selain itu saya juga tertarik mempelajari pengembangan website dan desain antarmuka karena bidang tersebut memadukan kreativitas dan kemampuan teknis secara bersamaan.
+</p>
+
+</div>
+
+<div class="card">
+
+<h2>🚀 Tujuan Karier</h2>
+
+<p>
+Saya memiliki cita-cita untuk menjadi profesional di bidang Teknologi Informasi yang mampu menciptakan solusi digital yang inovatif, kreatif, dan bermanfaat bagi masyarakat.
+</p>
+
+<p>
+Saya ingin terus mengembangkan kemampuan dalam bidang pengembangan website, desain antarmuka pengguna, serta teknologi digital lainnya agar dapat berkontribusi dalam berbagai proyek yang berdampak positif.
+</p>
+
+<p>
+Melalui proses belajar yang berkelanjutan, saya berharap dapat menjadi individu yang kompeten, adaptif, dan siap menghadapi tantangan dunia kerja di masa depan.
+</p>
+
+</div>
+
+<div class="card" id="tugas">
+
+<h2>📚 Tugas Grafika Komputer</h2>
+
+<a class="link-btn" href="https://youtu.be/0jJrwepXmns?si=J-Wg8lDKY_197bRs" target="_blank">
+Tugas 1 - Pengertian, Sejarah dan Tokoh Perintis Grafika Komputer
+</a>
+
+<a class="link-btn" href="https://youtu.be/6yALK2q-qmA?si=9qtwxvaZzI7MUedm" target="_blank">
+Tugas 2 - Sistem Grafika Komputer
+</a>
+
+<a class="link-btn" href="https://youtu.be/DCqN5fe5bEE?si=mdE9Q0TcHQyJOkBn" target="_blank">
+Tugas 3 - Algoritma Pembentukan Garis
+</a>
+
+<a class="link-btn" href="https://youtu.be/E2cH-opCXwQ?si=iCAuK4PS0xR-4Rno" target="_blank">
+Tugas 4 - Algoritma Pembentukan Lingkaran
+</a>
+
+<a class="link-btn" href="https://youtu.be/3uuRszzLexI?si=DK9K9qcmxyzZ__QF" target="_blank">
+Tugas 5 - Algoritma Pembentukan Kurva
+</a>
+
+</div>
+<div class="card" id="kuis">
+
+<h2>📝 Kuis Grafika Komputer</h2>
+
+<a class="link-btn" href="https://youtu.be/jsjr9nOzpdI?si=e4XTk0wTEQ62Oabo" target="_blank">
+🎯 Kuis 1
+</a>
+
+<a class="link-btn" href="https://youtu.be/F3hJmUZj9Ik?si=LwocUbbHwhJaGdgn" target="_blank">
+🎯 Kuis 2
+</a>
+
+<a class="link-btn" href="https://youtu.be/UsaDPISoh4Y?si=FDLgNl80_01TKlUi" target="_blank">
+🎯 Kuis 3
+</a>
+
+<a class="link-btn" href="https://youtu.be/eQvyIBddnGI?si=WZmlkl2_14XkNXc0" target="_blank">
+🎯 Kuis 4
+</a>
+
+</div>
+
+<div class="card">
+
+<h2>🏆 Pencapaian dan Pengalaman</h2>
+
+<p>
+Selama menjalani perkuliahan, saya terus berusaha meningkatkan kemampuan akademik dan keterampilan teknologi melalui berbagai tugas, praktikum, dan proyek yang diberikan.
+</p>
+
+<p>
+Saya percaya bahwa setiap tugas yang dikerjakan bukan hanya sebagai kewajiban akademik, tetapi juga sebagai sarana untuk mengembangkan kemampuan berpikir kritis, kreativitas, dan pemecahan masalah.
+</p>
+
+<p>
+Pengalaman dalam mempelajari Grafika Komputer memberikan wawasan baru mengenai bagaimana teknologi visual digunakan dalam berbagai bidang seperti desain, animasi, game, simulasi, dan pengembangan aplikasi modern.
+</p>
+
+</div>
+
+<div class="card">
+
+<h2>🌟 Motto Hidup</h2>
+
+<p>
+"Kesuksesan tidak datang dari keberuntungan semata, tetapi dari usaha, kerja keras, konsistensi, disiplin, dan kemauan untuk terus belajar menjadi lebih baik setiap hari."
+</p>
+
+<p>
+"Sebuah langkah kecil yang dilakukan setiap hari akan menghasilkan perubahan besar di masa depan."
+</p>
+
+</div>
+
+<div class="card contact" id="kontak">
+
+<h2>📧 Kontak</h2>
+
+<p><b>Nama :</b> Haura Azra Affifah</p>
+
+<p><b>NPM :</b> 2513025026</p>
+
+<p><b>Angkatan :</b> 2025</p>
+
+<p><b>Program Studi :</b> Teknologi Informasi</p>
+
+<p><b>Universitas :</b> Universitas Lampung</p>
+
+<p><b>Email :</b> hauraazraaffifah@gmail.com</p>
+
+<p><b>Status :</b> Mahasiswa Aktif</p>
+
+</div>
+
+</div>
+
+<footer>
+
+<h3>Haura Azra Affifah</h3>
+
+<p>Portfolio Mahasiswa Teknologi Informasi Universitas Lampung</p>
+
+<p>
+Website ini dibuat sebagai media dokumentasi tugas, kuis, dan perjalanan akademik pada mata kuliah Grafika Komputer.
+</p>
+
+<br>
+
+<p>
+© 2026 Haura Azra Affifah | All Rights Reserved
+</p>
+
+</footer>
+
+</body>
+</html>
